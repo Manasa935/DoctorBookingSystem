@@ -1,0 +1,13 @@
+hospital_key,hospital_name,category,address,city,state,pincode,phone,email,website,latitude,longitude
+apollo-jubilee,Apollo Hospitals Jubilee Hills,Private,"Film Nagar, Jubilee Hills, Hyderabad",Hyderabad,Telangana,500033,+91-40-23607777,,https://www.apollohospitals.com/,17.4156,78.4071
+kims-secunderabad,KIMS Hospitals Secunderabad,Private,"Minister Road, Secunderabad",Hyderabad,Telangana,500003,+91-40-44885000,,https://www.kimshospitals.com/,17.4399,78.4983
+yashoda-somajiguda,Yashoda Hospitals Somajiguda,Private,"Raj Bhavan Road, Somajiguda, Hyderabad",Hyderabad,Telangana,500082,+91-40-45674567,,https://www.yashodahospitals.com/,17.4213,78.4585
+care-banjara,CARE Hospitals Banjara Hills,Private,"Road No. 1, Banjara Hills, Hyderabad",Hyderabad,Telangana,500034,+91-40-61656565,,https://www.carehospitals.com/,17.4137,78.4481
+aig-gachibowli,AIG Hospitals,Private,"Mindspace Road, Gachibowli, Hyderabad",Hyderabad,Telangana,500032,+91-40-42444222,,https://aighospitals.com/,17.4399,78.3496
+continental-gachibowli,Continental Hospitals,Private,"Financial District, Nanakramguda, Hyderabad",Hyderabad,Telangana,500032,+91-40-67000000,,https://www.continentalhospitals.com/,17.4142,78.3432
+sunshine-secunderabad,Sunshine Hospitals Secunderabad,Private,"Paradise Circle, Secunderabad",Hyderabad,Telangana,500003,+91-40-44558888,,https://www.sunshinehospitals.com/,17.4426,78.4867
+nimshyderabad,Nizam's Institute of Medical Sciences,Government/Autonomous,"Punjagutta, Hyderabad",Hyderabad,Telangana,500082,+91-40-23320301,,https://www.nims.edu.in/,17.4226,78.4496
+osmania,Osmania General Hospital,Government,"Afzal Gunj, Hyderabad",Hyderabad,Telangana,500012,+91-40-24600146,,https://www.telangana.gov.in/,17.3712,78.4747
+gandhi,Gandhi Hospital,Government,"Musheerabad, Secunderabad",Hyderabad,Telangana,500003,+91-40-27505566,,https://www.telangana.gov.in/,17.4239,78.5064
+virinchi,Virinchi Hospitals,Private,"Banjara Hills, Hyderabad",Hyderabad,Telangana,500034,+91-40-46999999,,https://www.virinchihospitals.com/,17.4092,78.4489
+basavatarakam,Basavatarakam Indo-American Cancer Hospital,Private/Trust,"Road No. 10, Banjara Hills, Hyderabad",Hyderabad,Telangana,500034,+91-40-23534455,,https://www.basavatarakam.org/,17.4126,78.4379

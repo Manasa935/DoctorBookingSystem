@@ -1,0 +1,19 @@
+hospital_key,department_name,doctor_name,qualification,experience_years,consultation_fee,email,phone
+apollo-jubilee,Cardiology,Dr. Arjun Mehta,"MBBS, MD, DM Cardiology",14,900,doctor1@example.invalid,+91-9000000001
+apollo-jubilee,General Medicine,Dr. Kavya Rao,"MBBS, MD",9,600,doctor2@example.invalid,+91-9000000002
+kims-secunderabad,Orthopedics,Dr. Rohan Iyer,"MBBS, MS Orthopedics",12,750,doctor3@example.invalid,+91-9000000003
+kims-secunderabad,Neurology,Dr. Neha Sharma,"MBBS, MD, DM Neurology",11,850,doctor4@example.invalid,+91-9000000004
+yashoda-somajiguda,Cardiology,Dr. Vivek Nair,"MBBS, MD, DM Cardiology",16,1000,doctor5@example.invalid,+91-9000000005
+yashoda-somajiguda,Gastroenterology,Dr. Priya Menon,"MBBS, MD, DM Gastro",13,900,doctor6@example.invalid,+91-9000000006
+care-banjara,Dermatology,Dr. Ananya Kapoor,"MBBS, MD Dermatology",8,700,doctor7@example.invalid,+91-9000000007
+care-banjara,Pediatrics,Dr. Rahul Verma,"MBBS, MD Pediatrics",10,650,doctor8@example.invalid,+91-9000000008
+aig-gachibowli,Gastroenterology,Dr. Sameer Khan,"MBBS, MD, DM Gastro",15,950,doctor9@example.invalid,+91-9000000009
+aig-gachibowli,Neurology,Dr. Sneha Reddy,"MBBS, MD, DM Neurology",12,900,doctor10@example.invalid,+91-9000000010
+continental-gachibowli,General Medicine,Dr. Aditya Rao,"MBBS, MD",7,600,doctor11@example.invalid,+91-9000000011
+continental-gachibowli,Cardiology,Dr. Ishita Sen,"MBBS, MD, DM Cardiology",13,950,doctor12@example.invalid,+91-9000000012
+sunshine-secunderabad,Orthopedics,Dr. Kiran Joshi,"MBBS, MS Orthopedics",17,800,doctor13@example.invalid,+91-9000000013
+nimshyderabad,Neurology,Dr. Nikhil Rao,"MBBS, MD, DM Neurology",18,500,doctor14@example.invalid,+91-9000000014
+osmania,General Medicine,Dr. Suresh Kumar,"MBBS, MD",20,300,doctor15@example.invalid,+91-9000000015
+gandhi,Pediatrics,Dr. Lakshmi Devi,"MBBS, MD Pediatrics",16,250,doctor16@example.invalid,+91-9000000016
+virinchi,Ophthalmology,Dr. Harish Patel,"MBBS, MS Ophthalmology",9,700,doctor17@example.invalid,+91-9000000017
+basavatarakam,Oncology,Dr. Meera Thomas,"MBBS, MD, DM Oncology",15,1000,doctor18@example.invalid,+91-9000000018

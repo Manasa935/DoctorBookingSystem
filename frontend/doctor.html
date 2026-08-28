@@ -1,0 +1,7 @@
+<!DOCTYPE html><html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Doctor | Health Connect</title><link rel="stylesheet" href="/css/style.css"></head>
+<body><header class="topbar"><div class="brand">Health Connect</div><nav><a href="/hospitals.html">Hospitals</a><a href="/appointments.html">My Appointments</a><a id="dashboardLink" href="/login.html">Dashboard</a></nav></header>
+<main class="container"><div id="doctor"></div>
+<section class="booking-layout">
+<section class="form-card"><p class="eyebrow">BOOK AN APPOINTMENT</p><h2>Choose date</h2><p class="small">Only today and future dates can be selected.</p><label>Date<input type="date" id="date"></label><h2>Available time slots</h2><div id="slots" class="slot-grid"></div></section>
+<section class="form-card"><h2>Appointment summary</h2><div id="summary" class="summary-box"><p class="small">Select an available time slot to continue.</p></div><label>Reason for visit<textarea id="reason" placeholder="Optional"></textarea></label><button class="btn" id="bookBtn">Confirm Appointment</button><p id="message"></p></section>
+</section></main><script src="/js/doctor.js"></script><script src="/js/common.js"></script></body></html>
